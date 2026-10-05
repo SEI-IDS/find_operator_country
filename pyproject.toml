@@ -1,0 +1,8 @@
+[project]
+name = "find-operator-country"
+version = "0.1.0"
+description = "周波数バンドから事業者・国を検索する Streamlit アプリ"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.40.0",
+]
